@@ -1,0 +1,15 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Model file (auto-downloaded by the script, no need to upload ~8MB binary)
+hand_landmarker.task
+
+# OS junk files
+.DS_Store
+Thumbs.db
